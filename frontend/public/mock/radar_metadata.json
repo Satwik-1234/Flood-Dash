@@ -1,40 +1,7 @@
 {
-  "generated": 1797789168,
-  "host": "https://tilecache.rainviewer.com",
+  "generated_at": "2026-12-20T19:13:18Z",
   "radar": {
     "past": [
-      {
-        "time": 1797781800,
-        "path": "/v2/radar/91bca8cc86fe"
-      },
-      {
-        "time": 1797782400,
-        "path": "/v2/radar/af39fd51028b"
-      },
-      {
-        "time": 1797783000,
-        "path": "/v2/radar/7cfa89fdbe4e"
-      },
-      {
-        "time": 1797783600,
-        "path": "/v2/radar/6e5bad02b155"
-      },
-      {
-        "time": 1797784200,
-        "path": "/v2/radar/04b208a42e95"
-      },
-      {
-        "time": 1797784800,
-        "path": "/v2/radar/1266569725a7"
-      },
-      {
-        "time": 1797785400,
-        "path": "/v2/radar/a8d714724ea2"
-      },
-      {
-        "time": 1797786000,
-        "path": "/v2/radar/870676713d47"
-      },
       {
         "time": 1797786600,
         "path": "/v2/radar/b5d65efda8a3"
@@ -54,11 +21,45 @@
       {
         "time": 1797789000,
         "path": "/v2/radar/aa07b692944c"
+      },
+      {
+        "time": 1797789600,
+        "path": "/v2/radar/ac3c5ec1df9f"
+      },
+      {
+        "time": 1797790200,
+        "path": "/v2/radar/e7f2c99c4154"
+      },
+      {
+        "time": 1797790800,
+        "path": "/v2/radar/78596b708e5f"
+      },
+      {
+        "time": 1797791400,
+        "path": "/v2/radar/6a4ce47bce7a"
+      },
+      {
+        "time": 1797792000,
+        "path": "/v2/radar/2821bbd8b33e"
+      },
+      {
+        "time": 1797792600,
+        "path": "/v2/radar/d1dfe3d55d14"
+      },
+      {
+        "time": 1797793200,
+        "path": "/v2/radar/3367e9d7fd7a"
+      },
+      {
+        "time": 1797793800,
+        "path": "/v2/radar/5be73abcbb7b"
       }
     ],
     "nowcast": []
   },
   "satellite": {
     "infrared": []
-  }
+  },
+  "tile_url_template": "https://tilecache.rainviewer.com/v2/radar/{path}/256/{z}/{x}/{y}/2/1_1.png",
+  "sat_url_template": "https://tilecache.rainviewer.com/v2/satellite/infrared/{path}/256/{z}/{x}/{y}/0/0_0.png"
 }
