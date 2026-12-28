@@ -1,39 +1,8 @@
 {
-  "generated_at": "2026-12-28T16:21:22Z",
+  "generated": 1798479783,
+  "host": "https://tilecache.rainviewer.com",
   "radar": {
     "past": [
-      {
-        "time": 1798467600,
-        "path": "/v2/radar/a9de3e2ac11c"
-      },
-      {
-        "time": 1798468200,
-        "path": "/v2/radar/80df6fd05cd9"
-      },
-      {
-        "time": 1798468800,
-        "path": "/v2/radar/e317c701d4f9"
-      },
-      {
-        "time": 1798469400,
-        "path": "/v2/radar/53a42e833367"
-      },
-      {
-        "time": 1798470000,
-        "path": "/v2/radar/1081f783d44b"
-      },
-      {
-        "time": 1798470600,
-        "path": "/v2/radar/245de141500a"
-      },
-      {
-        "time": 1798471200,
-        "path": "/v2/radar/a37a06201b07"
-      },
-      {
-        "time": 1798471800,
-        "path": "/v2/radar/c784a001fcc3"
-      },
       {
         "time": 1798472400,
         "path": "/v2/radar/8d3fa0b909a3"
@@ -53,13 +22,43 @@
       {
         "time": 1798474800,
         "path": "/v2/radar/27968f6e96da"
+      },
+      {
+        "time": 1798475400,
+        "path": "/v2/radar/ae1b001696cd"
+      },
+      {
+        "time": 1798476000,
+        "path": "/v2/radar/1ac58fd4e01f"
+      },
+      {
+        "time": 1798476600,
+        "path": "/v2/radar/d13dcc3278bd"
+      },
+      {
+        "time": 1798477200,
+        "path": "/v2/radar/70a0594e5036"
+      },
+      {
+        "time": 1798477800,
+        "path": "/v2/radar/b8f4d0509e89"
+      },
+      {
+        "time": 1798478400,
+        "path": "/v2/radar/e92b1e784f6c"
+      },
+      {
+        "time": 1798479000,
+        "path": "/v2/radar/10dfa5463b7e"
+      },
+      {
+        "time": 1798479600,
+        "path": "/v2/radar/a7e73737b197"
       }
     ],
     "nowcast": []
   },
   "satellite": {
     "infrared": []
-  },
-  "tile_url_template": "https://tilecache.rainviewer.com/v2/radar/{path}/256/{z}/{x}/{y}/2/1_1.png",
-  "sat_url_template": "https://tilecache.rainviewer.com/v2/satellite/infrared/{path}/256/{z}/{x}/{y}/0/0_0.png"
+  }
 }
