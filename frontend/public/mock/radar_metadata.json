@@ -1,64 +1,65 @@
 {
-  "generated": 1798599151,
-  "host": "https://tilecache.rainviewer.com",
+  "generated_at": "2026-12-30T09:58:02Z",
   "radar": {
     "past": [
       {
-        "time": 1798591800,
-        "path": "/v2/radar/69d6186d3f24"
+        "time": 1798617000,
+        "path": "/v2/radar/4dcb945fba4c"
       },
       {
-        "time": 1798592400,
-        "path": "/v2/radar/6fafee01fd6a"
+        "time": 1798617600,
+        "path": "/v2/radar/c9451e32ded8"
       },
       {
-        "time": 1798593000,
-        "path": "/v2/radar/2e7de43744c4"
+        "time": 1798618200,
+        "path": "/v2/radar/ccfec4c0793a"
       },
       {
-        "time": 1798593600,
-        "path": "/v2/radar/025f9fda78f2"
+        "time": 1798618800,
+        "path": "/v2/radar/0a0f8d858d2e"
       },
       {
-        "time": 1798594200,
-        "path": "/v2/radar/2e4cb79649da"
+        "time": 1798619400,
+        "path": "/v2/radar/b4c942910fe1"
       },
       {
-        "time": 1798594800,
-        "path": "/v2/radar/0c645d0dce34"
+        "time": 1798620000,
+        "path": "/v2/radar/008e43969a2b"
       },
       {
-        "time": 1798595400,
-        "path": "/v2/radar/29078665800d"
+        "time": 1798620600,
+        "path": "/v2/radar/f6fa5687a7cc"
       },
       {
-        "time": 1798596000,
-        "path": "/v2/radar/bf49dc0c17e6"
+        "time": 1798621200,
+        "path": "/v2/radar/bab6e14ed5e4"
       },
       {
-        "time": 1798596600,
-        "path": "/v2/radar/e00a30218f11"
+        "time": 1798621800,
+        "path": "/v2/radar/09a9fcf44d95"
       },
       {
-        "time": 1798597200,
-        "path": "/v2/radar/793518231c79"
+        "time": 1798622400,
+        "path": "/v2/radar/1462a5cbbb32"
       },
       {
-        "time": 1798597800,
-        "path": "/v2/radar/59e3172fac2f"
+        "time": 1798623000,
+        "path": "/v2/radar/adcd45a1d36b"
       },
       {
-        "time": 1798598400,
-        "path": "/v2/radar/af450291da82"
+        "time": 1798623600,
+        "path": "/v2/radar/3817fa672349"
       },
       {
-        "time": 1798599000,
-        "path": "/v2/radar/fb1d80293712"
+        "time": 1798624200,
+        "path": "/v2/radar/2fbe400ce258"
       }
     ],
     "nowcast": []
   },
   "satellite": {
     "infrared": []
-  }
+  },
+  "tile_url_template": "https://tilecache.rainviewer.com/v2/radar/{path}/256/{z}/{x}/{y}/2/1_1.png",
+  "sat_url_template": "https://tilecache.rainviewer.com/v2/satellite/infrared/{path}/256/{z}/{x}/{y}/0/0_0.png"
 }
